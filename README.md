@@ -12,7 +12,7 @@
 
 - 🌱 Exploring: BioPython | Pandas | Genomics | Machine Learning
 
-- 📫 Connect with me on [LinkedIn]
+- 📫 Connect with me on [LinkedIn] www.linkedin.com/in/harshwardhan- -851b46383
 
 ## 🛠️ Skills & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
