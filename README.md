@@ -1,24 +1,36 @@
-# Hi there, I'm Harshwardhan 👋
+# Harshwardhan 🧬
 
-## 🧬 About Me
+**B.Sc. Biotechnology @ SRM Institute of Science and Technology**  
+Bioinformatics · Computational Biology · Python
 
-- 🎓 B.Sc. Biotechnology student @ SRM Institute of Science and Technology
+Building tools that apply programming to biological problems —
+from DNA sequence analysis to automated internship tracking with GitHub Actions.
 
-- 🔬 Passionate about **Bioinformatics** and **Computational Biology**
+## 🔬 Featured Projects
 
-- 🐍 Currently learning **Python** for biological data analysis
+| Project | What It Does | Tech |
+|---------|-------------|------|
+| [BioSequence Visualizer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/biosequence-visualizer) | OOP DNA analyzer with nucleotide distribution charts | Python, BioPython, Matplotlib |
+| [DNA Sequence Analyzer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/dna-sequence-analyzer) | Validates DNA, computes GC/AT content, generates reverse complement | Python |
+| [GC Content Analyzer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/gc-content-analyzer) | Calculates and classifies GC content with input validation | Python |
+| [Bioinformatics Internship Tracker](https://github.com/harshwardhan-bio/bioinformatics-tracker) | Automated RSS scraper with daily email alerts via GitHub Actions | Python, GitHub Actions, feedparser |
 
-- 📊 Building projects that combine biology + code
+## 🛠️ Skills & Tools
 
-- 🌱 Exploring: BioPython | Pandas | Genomics | Machine Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![BioPython](https://img.shields.io/badge/BioPython-3776AB?style=flat&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-- 📫 Connect with me on [LinkedIn] https://www.linkedin.com/in/harshwardhan-ㅤ-851b46383?utm_source=share_via&utm_content=profile&utm_medium=member_android
+## 📈 Current Focus
 
-## 🎯 Currently Working On
+- Building a Gene Expression Visualizer using NCBI datasets + Pandas
+- Deepening skills in data analysis for genomics
+- Seeking bioinformatics research internships
 
-- 30-day Python learning challenge
-- Building my first bioinformatics project portfolio
-- Preparing for research internship applications
+## 📫 Connect
 
----
-*"Biology gives you a brain. Life turns it into a mind."*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshwardhan-%E3%85%A4-851b46383)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/harshwardhan-bio)
