@@ -1,6 +1,6 @@
 # Harshwardhan 🧬
 
-**B.Sc. Biotechnology @ SRM Institute of Science and Technology**  
+**B.S. Biotechnology @ SRM Institute of Science and Technology**  
 Bioinformatics · Computational Biology · Python
 
 Building tools that apply programming to biological problems —
