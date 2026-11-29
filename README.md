@@ -10,6 +10,7 @@ from DNA sequence analysis to automated internship tracking with GitHub Actions.
 
 | Project | What It Does | Tech |
 |---------|-------------|------|
+| [NCBI Gene Analyzer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/ncbi-gene-analyzer) | Interactive NCBI Entrez ortholog fetcher, pairwise identity matrix, and comparative plots | Python, BioPython, Pandas, Seaborn |
 | [BioSequence Visualizer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/biosequence-visualizer) | OOP DNA analyzer with nucleotide distribution charts | Python, BioPython, Matplotlib |
 | [DNA Sequence Analyzer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/dna-sequence-analyzer) | Validates DNA, computes GC/AT content, generates reverse complement | Python |
 | [GC Content Analyzer](https://github.com/harshwardhan-bio/bioinformatics-projects/tree/main/gc-content-analyzer) | Calculates and classifies GC content with input validation | Python |
